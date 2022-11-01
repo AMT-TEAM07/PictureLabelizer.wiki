@@ -1,0 +1,1 @@
+Voici les différentes sources dont nous nous sommes inspirés au cours de ce projet.
