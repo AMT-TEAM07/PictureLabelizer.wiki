@@ -5,6 +5,6 @@ Voici nos conventions de nommages :
 * [Convention de nommage des buckets AWS](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
 
 ## Commit
-* Nos commis sont inspiré des [Conventionnal Commits](https://www.conventionalcommits.org/en/v1.0.0/). Nous utilisons toujours un préfix (`fix:` pour un fix, `feat:` pour une nouvelle feature, `chore:` si nous ajoutons des fichiers, `test:` pour les tests et `refactor:` pour les refactors) puis nous ajoutons la description du commit en anglais.
+Nos commis sont inspiré des [Conventionnal Commits](https://www.conventionalcommits.org/en/v1.0.0/). Nous utilisons toujours un préfix (`fix:` pour un fix, `feat:` pour une nouvelle feature, `chore:` si nous ajoutons des fichiers, `test:` pour les tests et `refactor:` pour les refactors) puis nous ajoutons la description du commit en anglais.
 
 Voici un exemple de commit: `feat: created commands to use AWS Rekognition`
