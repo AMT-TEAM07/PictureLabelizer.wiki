@@ -8,6 +8,8 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 
 ## SDK AWS
 
+* [Documentation sur les BucketS3](https://aws.amazon.com/fr/s3/)
+* [Documentation sur AWS Rekognition](https://docs.aws.amazon.com/rekognition/)
 * [Partage d'objet avec url présignée](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html)
 * [Convention de nommage dans un bucket S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
 * [Documentation d'AWS SDK v2](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/home.html)
