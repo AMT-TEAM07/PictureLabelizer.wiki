@@ -10,3 +10,9 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 * [Documentation de java 17](https://docs.oracle.com/en/java/javase/17/docs/api/)
 * [Installation de maven](https://maven.apache.org/install.html)
 * [Documentation de maven](https://maven.apache.org/index.html)
+
+## SDK AWS
+
+* [Partage d'objet avec url présignée](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html)
+* [Convention de nommage dans un bucket S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
+* [Documentation d'AWS SDK v2](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/home.html)
