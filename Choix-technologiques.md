@@ -8,4 +8,4 @@ Nous avons donc inclus le [SDK d'Amazon](https://docs.aws.amazon.com/sdk-for-jav
 
 Pour les tests, nous avons choisi la librairie [Junit](https://junit.org/junit5/docs/current/user-guide/) dans sa version 5. Nous avons choisi cette technologie car c'est l'une des plus connue et pratique parmi celle proposée. De plus nous avons l'habitude de travailler avec cette librairie.
 
-Nous utilisons la librairie dotEnv de java afin de gérer nos variables d'environnement. Nous l'avons choisi car c'est un standard apprécié et très utilisé pour gérer des variables d'environnement.
+Nous utilisons la librairie [dotenv](https://github.com/cdimascio/dotenv-java) afin de gérer nos variables d'environnement. Nous l'avons choisie car elle permet de gérer des fichier .env très facilement. De plus c'est une librairie opensource qui a environ ~200 stars.
