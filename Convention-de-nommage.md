@@ -2,7 +2,7 @@ Voici nos conventions de nommages :
 
 ## Code
 
-Nous utilisons la convention de nommage Java de [Oracle](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html). La documentation est en français et tout le reste est en anglais.
+Nous utilisons la convention de nommage Java d'[Oracle](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html). La documentation est en français et tout le reste est en anglais.
 
 ## AWS
 
