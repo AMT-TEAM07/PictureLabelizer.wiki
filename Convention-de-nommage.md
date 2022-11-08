@@ -3,6 +3,7 @@ Voici nos conventions de nommages :
 ## AWS
 
 Nous nous sommes inspiré de la [convention de nommage des buckets AWS](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html).
+
 Pour les images qui seront stockées dans S3 ainsi que les analyses au format JSON, c'est l'utilisateur qui choisit le nom de ces fichiers (exemple: *montreux.jpeg* pour une photo de Montreux. Le fichier json sera nommé *montreux.jpeg.json*). Pour des raisons pratiques nous allons probablement changer cela dans un futur proche et mettre des uid en tant que nom de fichier.
 
 ## Commit
